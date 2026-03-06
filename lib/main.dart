@@ -12,7 +12,7 @@ class mainClass extends StatelessWidget{
     return MaterialApp(
       home: 
       Scaffold(
-        body: SafeArea(child: Text("hello")),
+        body: SafeArea(child: Text("fuck  you")),
       ),
     );
   }
